@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+    <div class="wrapper">
+    <div class="form-wrapper sign-in">
+         <form action="">
+         <h2>login</h2>
+         <div class="input-group">
+         <input type="text" required id="username">
+         <label for="username">username</label>
+         </div>
+         <div class="input-group">
+         <input type="password" required id="password1">
+         <label for="password1">password</label>
+         </div>
+         <div class="remember">
+           <label><input type="checkbox">remember</label>
+         </div>
+           <button type="submit">login</button>
+           <div class="SignUp-link">
+            <p>don't have an account?<a href="#" class="SignUpbtn-link">Sign Up</a></p>
+           </div>
+         </form>
+    </div>
+
+    <div class="form-wrapper sign-up">
+         <form action="" onsubmit="return mahmoud()">
+         <h2>sign up</h2>
+         <div class="input-group">
+         <input type="text" required id="name">
+         <label for="name">username</label>
+         </div>
+         <div class="input-group">
+         <input type="email" required id="email">
+         <label for="email">email</label>
+         </div>
+         <div class="input-group">
+         <input type="password" required id="password">
+         <label for="password">password</label>
+         </div>
+         <div class="remember">
+           <label><input type="checkbox">i agree to the terms & conditions</label>
+         </div>
+           <button type="submit">sign up</button>
+           <div class="SignUp-link">
+            <p>Already have an account?<a href="#" class="Signinbtn-link">Sign in</a></p>
+           </div>
+         </form>
+    </div>
+    </div>
+
+
+    <script src="main.js"></script>
+  </body>
+</html>
